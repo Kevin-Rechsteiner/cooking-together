@@ -6,6 +6,3 @@ Thumbs.db
 # Lokale Einstellungen
 .env
 .env.*
-
-# Einstellungen für Claude Code (in allen Ordnern)
-.claude/
