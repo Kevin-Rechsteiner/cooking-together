@@ -6,5 +6,6 @@ Thumbs.db
 # Lokale Einstellungen
 .env
 .env.*
-.claude/settings.local.json
-/.claude/launch.json
+
+# Einstellungen für Claude Code (in allen Ordnern)
+.claude/
