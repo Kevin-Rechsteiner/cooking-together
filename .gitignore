@@ -1,0 +1,10 @@
+# Betriebssystem und IDE
+.DS_Store
+Thumbs.db
+.idea/
+
+# Lokale Einstellungen
+.env
+.env.*
+.claude/settings.local.json
+/.claude/launch.json
